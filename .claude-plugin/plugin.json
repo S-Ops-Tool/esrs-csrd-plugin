@@ -1,0 +1,70 @@
+{
+  "name": "esrs-csrd",
+  "version": "1.0.0",
+  "description": "Expertise ESRS/CSRD pour la conformité reporting de durabilité. Audit de rapports, évaluation de double matérialité, inventaire des datapoints, due diligence chaîne d'approvisionnement et veille réglementaire européenne.",
+  "author": "S-Ops-Tool",
+  "commands": [
+    {
+      "name": "audit-esrs",
+      "description": "Audit clause par clause d'un rapport de durabilité contre les standards ESRS avec notation 🟢🟡🔴",
+      "file": "commands/audit-esrs.md"
+    },
+    {
+      "name": "materiality",
+      "description": "Évaluation de double matérialité selon ESRS 1 §§25-62 et guide EFRAG IG-1",
+      "file": "commands/materiality.md"
+    },
+    {
+      "name": "datapoints",
+      "description": "Inventaire des ~1100 datapoints ESRS requis avec statut de collecte et systèmes sources",
+      "file": "commands/datapoints.md"
+    },
+    {
+      "name": "supply-chain",
+      "description": "Conformité CS3D/CSDDD, revue des contrats fournisseurs, devoir de vigilance",
+      "file": "commands/supply-chain.md"
+    },
+    {
+      "name": "brief-esg",
+      "description": "Veille réglementaire ESG, briefings quotidiens, préparation de réponse à incident",
+      "file": "commands/brief-esg.md"
+    },
+    {
+      "name": "respond-esg",
+      "description": "Réponses types aux questionnaires ESG : EcoVadis, CDP, investisseurs, DSAR",
+      "file": "commands/respond-esg.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "materiality-assessment",
+      "description": "Expertise en double matérialité ESRS, scoring d'impact et de risque financier, méthodologie EFRAG",
+      "file": "skills/materiality-assessment/SKILL.md"
+    },
+    {
+      "name": "esrs-gap-analysis",
+      "description": "Audit par standard E1-E5, S1-S4, G1 avec provisions de phase-in et exigences de divulgation",
+      "file": "skills/esrs-gap-analysis/SKILL.md"
+    },
+    {
+      "name": "datapoint-inventory",
+      "description": "Architecture des datapoints ESRS, plan de collecte, mapping des systèmes sources",
+      "file": "skills/datapoint-inventory/SKILL.md"
+    },
+    {
+      "name": "supply-chain-due-diligence",
+      "description": "6 étapes OCDE de diligence raisonnable, clauses ESG contractuelles, cartographie des risques fournisseurs",
+      "file": "skills/supply-chain-due-diligence/SKILL.md"
+    },
+    {
+      "name": "sustainability-reporting",
+      "description": "Principes de qualité ESRS 1, cross-référencement GRI/TCFD/ISSB, rédaction du rapport de durabilité",
+      "file": "skills/sustainability-reporting/SKILL.md"
+    },
+    {
+      "name": "regulatory-watch",
+      "description": "Écosystème réglementaire UE, calendrier CSRD, taxonomie verte, sources de veille ESG",
+      "file": "skills/regulatory-watch/SKILL.md"
+    }
+  ]
+}
